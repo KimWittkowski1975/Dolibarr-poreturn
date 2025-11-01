@@ -1,0 +1,202 @@
+# Copyright (C) 2025 Kim Wittkowski
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see https://www.gnu.org/licenses/.
+
+#
+# Generic
+#
+
+# Module label 'ModulePOReturnName'
+ModulePOReturnName = PO Rücksendungen
+# Module description 'ModulePOReturnDesc'
+ModulePOReturnDesc = Bestellungsrücksendungen verwalten
+
+#
+# Admin page
+#
+POReturnSetup = POReturn Einstellungen
+POReturnSetupPage = POReturn Einstellungsseite
+PORETURN_MYPARAM1 = Mein Parameter 1
+PORETURN_MYPARAM1Tooltip = Mein Parameter 1 Tooltip
+PORETURN_MYPARAM2 = Mein Parameter 2
+PORETURN_MYPARAM2Tooltip = Mein Parameter 2 Tooltip
+
+#
+# Buttons and Actions
+#
+CreatePOReturn = Rücklieferung erstellen
+Returns = Rücklieferungen
+POReturnsForThisPO = Rücklieferungen für diese Bestellung
+GeneratePDF = PDF erstellen
+FileGenerated = Datei erfolgreich erstellt
+
+#
+# About page
+#
+About = Über
+POReturnAbout = Über POReturn
+POReturnAboutPage = POReturn Über-Seite
+
+#
+# Sample page
+#
+POReturnArea = POReturn Bereich
+MyPageName = Mein Seitenname
+
+#
+# Sample widget
+#
+MyWidget = Mein Widget
+MyWidgetDescription = Mein Widget Beschreibung
+
+#
+# POReturn
+#
+POReturn = PO Rücksendung
+POReturns = PO Rücksendungen
+POReturnList = PO Rücksendungsliste
+POReturnsList = PO Rücksendungsliste
+NewPOReturn = Neue PO Rücksendung
+ShowPOReturn = PO Rücksendung anzeigen
+NoPOReturnsForProject = Keine PO Rücksendungen für dieses Projekt
+POReturnCard = PO Rücksendungskarte
+CreatePOReturn = PO Rücksendung erstellen
+ModifyPOReturn = PO Rücksendung ändern
+DeletePOReturn = PO Rücksendung löschen
+POReturnDeleted = PO Rücksendung gelöscht
+POReturnSaved = PO Rücksendung gespeichert
+
+# Fields
+Ref = Referenz
+PurchaseOrder = Lieferantenbestellung
+order_supplier = Lieferantenbestellung
+ThirdParty = Lieferant
+Project = Projekt
+ReturnType = Rücksendungstyp
+Status = Status
+DateCreation = Erstellt
+DateModification = Geändert
+DateReturnRequested = Rücksendung angefordert
+DateReturnSent = Rücksendung versandt
+DateReturnReceived = Rücksendung erhalten
+DateProcessed = Verarbeitet
+TrackingNumber = Sendungsnummer
+Carrier = Spediteur
+ReturnReason = Rücksendungsgrund
+InternalNotes = Interne Notizen
+SupplierNotes = Lieferantennotizen
+ResolutionNotes = Lösungsnotizen
+TotalAmountHT = Gesamtbetrag (ohne MwSt.)
+TotalAmountVAT = MwSt.-Betrag
+TotalAmountTTC = Gesamtbetrag (inkl. MwSt.)
+CreditedAmount = Gutgeschriebener Betrag
+
+# Return types
+Repair = Reparatur
+Credit = Gutschrift
+Replace = Austausch
+
+# Status
+Draft = Entwurf
+Validated = Validiert
+Sent = Versendet
+Received = Erhalten
+Processed = Verarbeitet
+
+# Return reasons
+Defect = Defekt
+WrongItem = Falscher Artikel
+Damage = Beschädigung
+Other = Sonstiges
+
+# Conditions
+Good = Gut
+Damaged = Beschädigt
+Unusable = Unbrauchbar
+
+# Resolutions
+Discard = Entsorgen
+
+# Messages
+POReturnCreated = PO Rücksendung %s erstellt
+POReturnUpdated = PO Rücksendung %s aktualisiert
+POReturnValidated = PO Rücksendung %s validiert
+POReturnDeleted = PO Rücksendung %s gelöscht
+ConfirmDeletePOReturn = Sind Sie sicher, dass Sie diese PO Rücksendung löschen möchten?
+POReturnMustBeValidated = PO Rücksendung muss zuerst validiert werden
+NoPOReturnFound = Keine PO Rücksendung gefunden
+
+# Errors
+ErrorPOReturnNotFound = PO Rücksendung nicht gefunden
+ErrorCannotDeletePOReturn = Diese PO Rücksendung kann nicht gelöscht werden
+ErrorOrderSupplierRequired = Bestellung ist erforderlich
+ErrorQtyReturnRequired = Rücksendungsmenge ist erforderlich
+
+# Export/Import
+POReturnExport = PO Returns exportieren
+POReturnImport = PO Returns importieren
+
+# Strings für card.php und list.php
+NewPOReturn = Neue Bestellungsrückgabe
+CreateNewPOReturn = Neue Bestellungsrückgabe erstellen
+ExistingPOReturns = Vorhandene Bestellungsrückgaben
+NoExistingPOReturns = Keine vorhandenen Bestellungsrückgaben für diese Bestellung
+SelectProductsToReturn = Produkte zur Rücksendung auswählen
+QtyToReturn = Rückgabemenge
+OrderedQty = Bestellte Menge
+SpecificReason = Spezifischer Grund
+OptionalSpecificReason = Optionaler spezifischer Grund
+CreatePOReturn = PO Rücksendung erstellen
+LinesAddedSuccessfully = Zeilen erfolgreich hinzugefügt
+POReturnCreatedSuccessfully = PO Rücksendung erfolgreich erstellt
+NoPurchaseOrderLinesFound = Keine Bestellzeilen gefunden
+POReturnOnlyFromValidatedPO = PO Rücksendungen können nur von validierten Bestellungen erstellt werden
+ConfirmValidatePOReturn = Sind Sie sicher, dass Sie diese PO Rücksendung validieren möchten?
+ConfirmClosePOReturn = Sind Sie sicher, dass Sie diese PO Rücksendung schließen möchten?
+ValidatePOReturn = PO Rücksendung validieren
+ClosePOReturn = PO Rücksendung schließen
+Select = Auswählen
+SetToDraft = Auf Entwurf setzen
+ConfirmSetToDraft = Sind Sie sicher, dass Sie dies auf Entwurf setzen möchten?
+POReturnClosed = Bestellungsrückgabe erfolgreich geschlossen
+
+# Zusätzliche Statusmeldungen
+StatusDraft = Entwurf
+StatusValidated = Bestätigt
+StatusSent = Gesendet
+StatusReceived = Erhalten
+StatusProcessed = Verarbeitet
+StatusCanceled = Storniert
+
+# Button-Labels
+BackToList = Zurück zur Liste
+View = Anzeigen
+Choose = Auswählen...
+
+# Email und Dokumente
+SendMail = E-Mail senden
+SendPOReturnRef = Bestellungsrückgabe senden
+Documents = Dokumente
+Notes = Notizen
+Events = Ereignisse
+InternalNotes = Interne Notizen
+SupplierNotes = Lieferantennotizen
+ResolutionNotes = Lösungsnotizen
+NotePublic = Öffentliche Notiz
+NotePrivate = Private Notiz
+
+# Linked objects
+SupplierOrder = Lieferantenbestellung
+supplier_order = Lieferantenbestellung
+order_supplier = Lieferantenbestellung

@@ -1,0 +1,208 @@
+# Copyright (C) 2025 Kim Wittkowski
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see https://www.gnu.org/licenses/.
+
+#
+# Generic
+#
+
+# Module label 'ModulePOReturnName'
+ModulePOReturnName = PO Returns
+# Module description 'ModulePOReturnDesc'
+ModulePOReturnDesc = Purchase Order Return Management
+
+#
+# Admin page
+#
+POReturnSetup = POReturn setup
+POReturnSetupPage = POReturn setup page
+PORETURN_MYPARAM1 = My param 1
+ReturnTypesConfiguration = Return Types Configuration
+ReturnTypesConfig = Configure available return types (one per line)
+ReturnTypes = Return Types
+ReturnReasonsConfiguration = Return Reasons Configuration  
+ReturnReasonsConfig = Configure available return reasons (one per line)
+ReturnReasons = Return Reasons
+OnePerLine = One per line
+SetupSaved = Configuration saved successfully
+RemoveLink = Remove link
+PORETURN_MYPARAM1Tooltip = My param 1 tooltip
+PORETURN_MYPARAM2 = My param 2
+PORETURN_MYPARAM2Tooltip = My param 2 tooltip
+
+#
+# Buttons and Actions
+#
+CreatePOReturn = Create Return
+Returns = Returns
+POReturnsForThisPO = Returns for this Purchase Order
+GeneratePDF = Generate PDF
+FileGenerated = File generated successfully
+
+#
+# About page
+#
+About = About
+POReturnAbout = About POReturn
+POReturnAboutPage = POReturn about page
+
+#
+# Sample page
+#
+POReturnArea = POReturn area
+MyPageName = My page name
+
+#
+# Sample widget
+#
+MyWidget = My widget
+MyWidgetDescription = My widget description
+
+#
+# POReturn
+#
+POReturn = PO Return
+POReturns = PO Returns
+POReturnList = PO Return List
+POReturnsList = PO Returns List
+NewPOReturn = New PO Return
+ShowPOReturn = Show PO Return
+NoPOReturnsForProject = No PO Returns for this project
+POReturnCard = PO Return Card
+CreatePOReturn = Create PO Return
+ModifyPOReturn = Modify PO Return
+DeletePOReturn = Delete PO Return
+POReturnDeleted = PO Return deleted
+POReturnSaved = PO Return saved
+
+# Fields
+Ref = Reference
+PurchaseOrder = Purchase Order
+order_supplier = Purchase Order
+ThirdParty = Supplier
+Project = Project
+ReturnType = Return Type
+Status = Status
+DateCreation = Created
+DateModification = Modified
+DateReturnRequested = Return Requested
+DateReturnSent = Return Sent
+DateReturnReceived = Return Received
+DateProcessed = Processed
+TrackingNumber = Tracking Number
+Carrier = Carrier
+ReturnReason = Return Reason
+InternalNotes = Internal Notes
+SupplierNotes = Supplier Notes
+ResolutionNotes = Resolution Notes
+TotalAmountHT = Total Amount (excl. VAT)
+TotalAmountVAT = VAT Amount
+TotalAmountTTC = Total Amount (incl. VAT)
+CreditedAmount = Credited Amount
+
+# Return types
+Repair = Repair
+Credit = Credit
+Replace = Replace
+
+# Status
+Draft = Draft
+Validated = Validated
+Sent = Sent
+Received = Received
+Processed = Processed
+
+# Return reasons
+Defect = Defect
+WrongItem = Wrong Item
+Damage = Damage
+Other = Other
+
+# Conditions
+Good = Good
+Damaged = Damaged
+Unusable = Unusable
+
+# Resolutions
+Discard = Discard
+
+# Messages
+POReturnCreated = PO Return %s created
+POReturnUpdated = PO Return %s updated
+POReturnValidated = PO Return %s validated
+POReturnDeleted = PO Return %s deleted
+ConfirmDeletePOReturn = Are you sure you want to delete this PO Return?
+POReturnMustBeValidated = PO Return must be validated first
+NoPOReturnFound = No PO Return found
+
+# Errors
+ErrorPOReturnNotFound = PO Return not found
+ErrorCannotDeletePOReturn = Cannot delete this PO Return
+ErrorOrderSupplierRequired = Purchase Order is required
+ErrorQtyReturnRequired = Return quantity is required
+
+# Export/Import
+POReturnExport = Export PO Returns
+POReturnImport = Import PO Returns
+
+# Strings for card.php and list.php
+NewPOReturn = New PO Return
+CreateNewPOReturn = Create New PO Return
+ExistingPOReturns = Existing PO Returns
+NoExistingPOReturns = No existing PO returns for this purchase order
+SelectProductsToReturn = Select Products to Return
+QtyToReturn = Quantity to Return
+OrderedQty = Ordered Quantity
+SpecificReason = Specific Reason
+OptionalSpecificReason = Optional specific reason
+CreatePOReturn = Create PO Return
+LinesAddedSuccessfully = Lines added successfully
+POReturnCreatedSuccessfully = PO Return created successfully
+NoPurchaseOrderLinesFound = No purchase order lines found
+POReturnOnlyFromValidatedPO = PO Returns can only be created from validated purchase orders
+ConfirmValidatePOReturn = Are you sure you want to validate this PO Return?
+ConfirmClosePOReturn = Are you sure you want to close this PO Return?
+ValidatePOReturn = Validate PO Return
+ClosePOReturn = Close PO Return
+Select = Select
+SetToDraft = Set to Draft
+ConfirmSetToDraft = Are you sure you want to set this to draft?
+POReturnClosed = PO Return closed successfully
+
+# Additional status messages
+StatusDraft = Draft
+StatusValidated = Validated
+StatusSent = Sent
+StatusReceived = Received
+StatusProcessed = Processed
+StatusCanceled = Canceled
+
+# Button labels
+BackToList = Back to List
+View = View
+Choose = Choose...
+
+# Email and documents
+SendMail = Send Email
+SendPOReturnRef = Send PO Return
+Documents = Documents
+Notes = Notes
+Events = Events
+NotePublic = Public Note
+NotePrivate = Private Note
+
+# Linked objects
+SupplierOrder = Purchase Order
+supplier_order = Purchase Order
+order_supplier = Purchase Order

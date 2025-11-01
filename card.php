@@ -1,5 +1,5 @@
 <?php
-/* Copyright (C) 2025 Kim Wittkowski */
+/* Copyright (C) 2025 Kim Wittkowski <kim@wittkowski-it.de> */
 
 /**
  * \file    card.php

@@ -1,5 +1,5 @@
 <?php
-/* Copyright (C) 2025 Kim Wittkowski */
+/* Copyright (C) 2025 Kim Wittkowski <kim@wittkowski-it.de> */
 
 // Protection to avoid direct call of template
 if (empty($conf) || !is_object($conf)) {
